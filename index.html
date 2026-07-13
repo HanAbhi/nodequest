@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NodeQuest</title>
+    <link rel="stylesheet" href="src/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-board" aria-label="NodeQuest circuit challenge">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">NodeQuest</p>
+            <h1>Master circuits one node at a time.</h1>
+          </div>
+          <div class="player-card" aria-label="Player progress">
+            <div class="avatar" id="avatar">NQ</div>
+            <div>
+              <strong id="rankLabel">Lab Rookie</strong>
+              <span id="xpLabel">0 XP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-info">
+            <span id="levelLabel">Level 1 of 5</span>
+            <span id="streakLabel">Streak: 0</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+        <section class="challenge">
+          <div class="circuit-panel">
+            <svg class="circuit-svg" viewBox="0 0 520 320" role="img" aria-labelledby="circuitTitle circuitDesc">
+              <title id="circuitTitle">Circuit puzzle diagram</title>
+              <desc id="circuitDesc">A simple circuit diagram for the active challenge.</desc>
+              <g id="circuitDrawing"></g>
+            </svg>
+          </div>
+
+          <div class="question-panel">
+            <div class="level-chip" id="topicLabel">Ohm's Law</div>
+            <h2 id="challengeTitle">Loading challenge</h2>
+            <p id="challengePrompt"></p>
+
+            <label class="answer-label" for="answerInput">Your answer</label>
+            <div class="answer-row">
+              <input id="answerInput" type="text" autocomplete="off" placeholder="Example: 6">
+              <button id="submitBtn" type="button">Submit</button>
+            </div>
+
+            <div class="actions">
+              <button id="hintBtn" type="button">Hint</button>
+              <button id="netlistBtn" type="button">Netlist</button>
+              <button id="nextBtn" type="button" disabled>Next Level</button>
+            </div>
+
+            <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+            <pre class="netlist" id="netlist" hidden></pre>
+          </div>
+        </section>
+      </section>
+
+      <aside class="side-panel" aria-label="Rewards and badges">
+        <section>
+          <h2>Equipment</h2>
+          <div class="equipment" id="equipmentList"></div>
+        </section>
+
+        <section>
+          <h2>Badges</h2>
+          <div class="badges" id="badgeList"></div>
+        </section>
+
+        <section>
+          <h2>Quest Map</h2>
+          <ol class="quest-map" id="questMap"></ol>
+        </section>
+      </aside>
+    </main>
+
+    <script src="src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "nodequest",
+  "version": "0.1.0",
+  "description": "A gamified circuit learning prototype for nodal analysis and LTspice-style thinking.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "check": "node --check src/app.js"
+  },
+  "keywords": [
+    "circuits",
+    "education",
+    "nodal-analysis",
+    "ltspice",
+    "gamified-learning"
+  ],
+  "license": "MIT",
+  "devDependencies": {}
+}
